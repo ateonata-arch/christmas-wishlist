@@ -1,6 +1,6 @@
 // Central, validated access to environment variables. Server-only values are only read in server code.
 function need(name: string): string {
-  const v = process.env[name];
+  const v = process.env[name]?.trim(); // pasted values often carry a stray space or newline
   if (!v) throw new Error(`Missing environment variable ${name}. See .env.example and README.md.`);
   return v;
 }
