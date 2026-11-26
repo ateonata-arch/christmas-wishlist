@@ -1,0 +1,14 @@
+{
+  "event": { "name": "Christmas", "date": "2026-12-25", "timezone": "Asia/Jakarta" },
+  "participants": [
+    { "name": "Chris",  "pin": "1111" },
+    { "name": "Bella",  "pin": "2222" },
+    { "name": "Mia",    "pin": "3333" },
+    { "name": "Noah",   "pin": "4444" },
+    { "name": "Olivia", "pin": "5555" },
+    { "name": "Ethan",  "pin": "6666" },
+    { "name": "Grace",  "pin": "7777" },
+    { "name": "Lucas",  "pin": "8888" },
+    { "name": "Hannah", "pin": "9999" }
+  ]
+}

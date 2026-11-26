@@ -1,0 +1,8 @@
+node_modules
+.next
+.env
+.env.local
+participants.local.json
+*.tsbuildinfo
+next-env.d.ts
+.netlify
